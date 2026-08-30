@@ -179,28 +179,6 @@ py main.py
 
 The values shown will vary depending on the system on which the program is executed.
 
----
-
-## 📸 Screenshots
-
-### Project Structure
-
-![Project Structure](01-project-structure.png)
-
-### HostInfo Class
-
-![HostInfo Class](02-host-info-class.png)
-
-### Windows Host Implementation
-
-![Windows Host](03-windows-host.png)
-
-### Program Output
-
-![Program Output](04-output.png)
-
----
-
 ## 🧠 Concepts Demonstrated
 
 1. Classes and Objects
